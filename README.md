@@ -43,9 +43,7 @@ projeto-integrador/
 1. Opções de Execução:
 1.1 Clone - git clone https://github.com/isabelyagama/projeto-integrador
 1.2 Baixe este repositório para o seu computador.
-<img width="1912" height="640" alt="image" src="https://github.com/user-attachments/assets/a88afcfa-b2ae-46e1-a662-1d169bd07b35" />
-
-
+!download zip.jpg
 2. Abra o arquivo `index.html` diretamente no navegador de sua preferência (ou utilize uma extensão como *Live Server* no VS Code).
 ## Contexto Acadêmico
 
