@@ -40,10 +40,8 @@ projeto-integrador/
 ```[cite: 1, 2, 3]
 
 ## Como Executar Localmente
-1. Opções de Execução:
-1.1 Clone - git clone https://github.com/isabelyagama/projeto-integrador
-1.2 Baixe este repositório para o seu computador.
-!download zip.jpg
+1. Clone - git clone https://github.com/isabelyagama/projeto-integrador
+
 2. Abra o arquivo `index.html` diretamente no navegador de sua preferência (ou utilize uma extensão como *Live Server* no VS Code).
 ## Contexto Acadêmico
 
