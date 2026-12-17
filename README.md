@@ -37,7 +37,7 @@ projeto-integrador/
     └── css/
         ├── reset.css
         └── style.css
-```[cite: 1, 2, 3]
+```[cite: 1, 2, 3]´´´´
 
 ## Como Executar Localmente
 1. Clone - git clone https://github.com/isabelyagama/projeto-integrador
